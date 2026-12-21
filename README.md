@@ -141,7 +141,7 @@ python retrain_incremental.py  # Incremental update
 
 ## License
 
-[MIT](LICENSE)
+[MITNC-1.0](LICENSE): MIT terms for everyone except Anthropic, in support of open AI research and the community that does it.
 
 ---
 
